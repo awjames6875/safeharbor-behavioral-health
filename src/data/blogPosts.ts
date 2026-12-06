@@ -3963,5 +3963,102 @@ If you are ready, we are here. Safe Harbor Behavioral Health, 2510 East 15th Str
       { question: 'Who does Safe Harbor serve?', answer: 'We serve ages 5 and up: kids, teenagers, adults and families. We offer individual therapy, addiction recovery, child and teen therapy, family therapy and Body & Brain.' },
       { question: 'What does "from pain to possibility" mean?', answer: 'It is my mission. I want to help people see themselves differently, so they can see what is possible for them beyond the pain they are in. We don\'t fix people. People do that themselves, and we clean the glasses.' }
     ]
+  },
+  {
+    slug: 'why-motivated-people-still-struggle-blind-spot',
+    title: 'Why Motivated People Still Struggle: The Blind Spot Nobody Sees',
+    excerpt: 'You can want to change and still keep hitting the same wall. Here is why, and how counseling moves you from problem to possibility.',
+    content: `
+# Why Motivated People Still Struggle: The Blind Spot Nobody Sees
+
+
+## You Can Be Motivated and Still Get Stuck
+
+You can want to change and still keep running into the same wall. I believe it comes down to a blind spot: something you can't see about yourself.
+
+## The Lane You Can't See
+
+Think about changing lanes on the highway. If a car is in your blind spot and you don't see it, you can cause an accident. You can hurt yourself, and you can hurt the other person. You weren't careless. You just couldn't see it.
+
+Life works the same way. When something sits in our blind spot, we keep moving, and we keep running into the same trouble. I believe pretty much every issue we go through traces back to a blind spot.
+
+## What Counseling Does
+
+Counseling gives you access to your blind spot. Therapy is how we clean the glasses. We help you find your blind spots, and we give you the tools to clear away whatever is standing between you and who you really are.
+
+We partner with you in finding it. We don't make you into someone new. We help you come back to who you were before the pain.
+
+## Our Mission and What We Believe
+
+At Safe Harbor Behavioral Health, we believe everyone deserves access to high-quality mental health care. Our mission is to provide a safe, supportive environment where individuals can heal, grow, and thrive.
+
+We also believe no one is broken. Nobody needs to be fixed. All we do is clean your glasses so you can see yourself differently.
+
+And we believe counseling is a partnership. We work collaboratively with you to achieve your goals. You do the changing, and we partner with you while you do it.
+
+## Where Breakthroughs Happen
+
+I believe breakthroughs happen in the blind spots. When you can finally see what was hidden, that is the start of a new realm of possibility. You begin to want new actions, things you haven't seen before.
+
+And when you have real access to your blind spot, you can make the changes yourself. We don't do the changing for you. We partner with you while you do it.
+
+## From Problem to Possibility
+
+The problem was never that you weren't trying. It was something you couldn't see. Once you can see it, the feeling shifts, from problem to possibility.
+
+## What We Offer at Safe Harbor
+
+At Safe Harbor Behavioral Health, we work with **ages 5 and up: kids, teens, and adults**. Our services include individual therapy, addiction recovery, child and teen therapy, and family therapy.
+
+We accept **Medicaid/SoonerCare, Blue Cross Blue Shield, Aetna, and United Healthcare**. If you're unsure about your plan, call and ask.
+
+We're here in Tulsa: **2510 East 15th Street, Suite 207, Tulsa, OK 74104**. Call **(918) 553-5746** to talk about what you're facing.
+
+## FAQ
+
+### What if I don't know what my blind spot is?
+
+That's the point. A blind spot is something you can't see on your own. A therapist partners with you to find it, so you don't have to figure it out alone.
+
+### Does finding my blind spot mean I'll change overnight?
+
+No. Seeing clearly is the beginning. Then you take new actions, and you do the changing. We partner with you while you do it.
+
+### Is therapy only for people with addiction?
+
+No. We work with individuals, teens, kids, and families. Addiction recovery is one of our services, and individual, child and teen, and family therapy are others.
+
+### What if my insurance doesn't cover it?
+
+[Call us](https://www.safeharborbehavioralhealth.com/contact) first and ask. We accept Medicaid/SoonerCare, Blue Cross Blue Shield, Aetna, and United Healthcare.
+
+## If You're in Crisis
+
+If you or someone you love is in crisis, call or text 988 any time.
+
+## Get Help at Safe Harbor
+
+**Safe Harbor Behavioral Health**  
+2510 East 15th Street, Suite 207  
+Tulsa, OK 74104  
+(918) 553-5746
+`,
+    author: 'Adam James',
+    date: 'December 5, 2026',
+    readTime: '4 min read',
+    category: 'addiction recovery',
+    tags: ['addiction recovery', 'motivation', 'blind spot', 'family', 'therapy'],
+    featured: false,
+    icon: '📝',
+    metaTitle: 'Motivated But Still Stuck? The Blind Spot You Can\'t See | Safe Harbor',
+    metaDescription: 'Why motivated people still get stuck: a blind spot you can\'t see on your own. How counseling partners with you. Safe Harbor, Tulsa: (918) 553-5746',
+    relatedPosts: ['drug-alcohol-help-tulsa-what-to-expect'],
+    reviewedBy: { name: 'Lisa M. Banks', credentials: 'MSW, PsyM, MSCJ, LSW. Compliance Director, Safe Harbor Behavioral Health', url: '' },
+    faq: [
+      { question: 'What if I don\'t know what my blind spot is?', answer: 'That\'s the point. A blind spot is something you can\'t see on your own. A therapist partners with you to find it, so you don\'t have to figure it out alone.' },
+      { question: 'Does finding my blind spot mean I\'ll change overnight?', answer: 'No. Seeing clearly is the beginning. Then you take new actions, and you do the changing. We partner with you while you do it.' },
+      { question: 'Is therapy only for people with addiction?', answer: 'No. We work with individuals, teens, kids, and families. Addiction recovery is one of our services, and individual, child and teen, and family therapy are others.' },
+      { question: 'What if my insurance doesn\'t cover it?', answer: 'Call us first and ask. We accept Medicaid/SoonerCare, Blue Cross Blue Shield, Aetna, and United Healthcare.' }
+    ]
   }
 ]
