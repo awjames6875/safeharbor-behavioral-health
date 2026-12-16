@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import PageBanner from '@/components/sections/PageBanner'
 import ContactForm from '@/components/ContactForm'
 
 export const metadata: Metadata = {
@@ -102,16 +103,12 @@ export default function ContactPage() {
       />
     
     <div className="min-h-screen">
-      <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white pt-44 pb-16">
-        <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-4">Contact Us</h1>
-          <p className="text-xl opacity-95 max-w-2xl">
-            Ready to take the first step? Reach out to schedule an appointment or learn more about our services.
-          </p>
-        </div>
-      </section>
+      <PageBanner
+          title="Contact Us"
+          subtitle="Ready to take the first step? Reach out to schedule an appointment or learn more about our services."
+        />
 
-      <section className="py-16 bg-white">
+      <section className="py-24 bg-cream-50">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             <div>
@@ -129,7 +126,7 @@ export default function ContactPage() {
                     </svg>
                     <div>
                       <p className="font-medium text-gray-900">Phone</p>
-                      <a href="tel:918-553-5746" className="text-gray-600 hover:text-primary-600">
+                      <a href="tel:918-553-5746" className="btn-primary mt-1">
                         (918) 553-5746
                       </a>
                     </div>

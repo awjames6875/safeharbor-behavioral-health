@@ -21,10 +21,10 @@ export default function BehavioralAssessmentsPage() {
       ]} />
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Comprehensive Behavioral Assessments</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">Comprehensive Behavioral Assessments</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Thorough evaluations to understand your child's behavioral patterns and mental health needs
             </p>
@@ -220,19 +220,19 @@ export default function BehavioralAssessmentsPage() {
               <div>
                 <h2 className="text-2xl font-bold text-navy-800 mb-6">Assessment Duration & Process</h2>
                 <div className="space-y-4">
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Total Time Frame</h3>
                     <p className="text-gray-700">2-3 weeks from start to completion, including report preparation</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Assessment Sessions</h3>
                     <p className="text-gray-700">3-4 sessions total, each lasting 60-120 minutes depending on age</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Report Delivery</h3>
                     <p className="text-gray-700">Comprehensive written report provided within 1 week of final session</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Follow-up Support</h3>
                     <p className="text-gray-700">Additional consultation available to discuss implementation of recommendations</p>
                   </div>

@@ -302,9 +302,9 @@ export default function VoiceAgent() {
                                 <div className="flex justify-start">
                                     <div className="bg-white rounded-2xl rounded-bl-md px-4 py-3 shadow-sm border border-gray-100">
                                         <div className="flex gap-1.5">
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '0ms' }} />
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '150ms' }} />
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '300ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '0ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '150ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '300ms' }} />
                                         </div>
                                     </div>
                                 </div>
@@ -382,7 +382,7 @@ export default function VoiceAgent() {
                                         key={action}
                                         onClick={() => sendMessage(action)}
                                         disabled={isLoading}
-                                        className="px-3 py-1.5 bg-gray-100 hover:bg-teal-50 hover:text-teal-700 text-gray-600 text-xs rounded-full whitespace-nowrap transition-colors disabled:opacity-50"
+                                        className="px-3 py-1.5 bg-gray-100 hover:bg-teal-50 hover:text-teal-700 text-navy-900 text-xs rounded-full whitespace-nowrap transition-colors disabled:opacity-50"
                                     >
                                         {action}
                                     </button>

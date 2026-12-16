@@ -21,10 +21,10 @@ export default function SchoolSupportPage() {
       ]} />
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">School Support Services</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">School Support Services</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Comprehensive mental health support to help students succeed academically and socially
             </p>
@@ -212,19 +212,19 @@ export default function SchoolSupportPage() {
               <div>
                 <h2 className="text-2xl font-bold text-navy-800 mb-6">Session Duration & Frequency</h2>
                 <div className="space-y-4">
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Session Length</h3>
                     <p className="text-gray-700">45-60 minutes for individual sessions; varies for consultations</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Frequency</h3>
                     <p className="text-gray-700">Weekly during school year; flexible scheduling during breaks</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Duration</h3>
                     <p className="text-gray-700">Varies by needs; typically spans full academic year</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Scheduling</h3>
                     <p className="text-gray-700">After-school and evening appointments available</p>
                   </div>

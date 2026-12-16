@@ -105,7 +105,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const categories = [
     { name: 'Child', slug: 'child', color: 'bg-blue-100 text-blue-800' },
-    { name: 'Teen', slug: 'teen', color: 'bg-purple-100 text-purple-800' },
+    { name: 'Teen', slug: 'teen', color: 'bg-teal-100 text-teal-800' },
     { name: 'Parents', slug: 'parents', color: 'bg-green-100 text-green-800' },
     { name: 'Body & Brain', slug: 'body-brain', color: 'bg-orange-100 text-orange-800' },
   ]
@@ -172,7 +172,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {/* Article Content */}
             <div className="lg:col-span-3">
               {/* Excerpt */}
-              <div className="bg-cream-50 border-l-4 border-teal-500 p-6 mb-8">
+              <div className="bg-cream-50 border border-navy-900/10 p-6 mb-8">
                 <p className="text-lg text-navy-700 italic">
                   {post.excerpt}
                 </p>

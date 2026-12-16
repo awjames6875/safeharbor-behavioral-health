@@ -4,6 +4,13 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 
+interface NavItem {
+  href: string
+  label: string
+  mobileOnly?: boolean
+  subItems?: { href: string; label: string }[]
+}
+
 interface NavProps {
   mobile?: boolean
   onItemClick?: () => void
@@ -14,10 +21,9 @@ export default function Navigation({ mobile = false, onItemClick }: NavProps) {
   const pathname = usePathname()
   const [openDropdown, setOpenDropdown] = useState<string | null>(null)
 
-  const navItems = [
-    { href: '/', label: 'Home' },
+  const navItems: NavItem[] = [
+    { href: '/', label: 'Home', mobileOnly: true },
     { href: '/parents', label: 'For Parents' },
-    { href: '/partners', label: 'Partner With Us' },
     {
       href: '/services',
       label: 'Services',
@@ -33,7 +39,13 @@ export default function Navigation({ mobile = false, onItemClick }: NavProps) {
         { href: '/programs/body-brain', label: 'Body-Brain Integration' },
       ],
     },
-    { href: '/about', label: 'About' },
+    {
+      href: '/about',
+      label: 'About',
+      subItems: [
+        { href: '/partners', label: 'Partner With Us' },
+      ],
+    },
     {
       href: '/locations',
       label: 'Locations',
@@ -60,10 +72,10 @@ export default function Navigation({ mobile = false, onItemClick }: NavProps) {
       label: 'Resources',
       subItems: [
         { href: '/resources/crisis-help', label: 'Crisis Help' },
+        { href: '/blog', label: 'Blog' },
       ],
     },
-    { href: '/blog', label: 'Blog' },
-    { href: '/contact', label: 'Contact' },
+    { href: '/contact', label: 'Contact', mobileOnly: true },
   ]
 
   const handleDropdownToggle = (label: string) => {
@@ -144,7 +156,7 @@ export default function Navigation({ mobile = false, onItemClick }: NavProps) {
 
   return (
     <nav className="flex items-center gap-0.5 whitespace-nowrap">
-      {navItems.map((item) => (
+      {navItems.filter((item) => !item.mobileOnly).map((item) => (
         <div key={item.href} className="relative group flex items-center h-10">
           {item.subItems ? (
             <>

@@ -6,7 +6,7 @@ import Link from 'next/link'
 
 export default function BodyBrainFeature() {
   return (
-    <section className="section-padding bg-cream-50 overflow-hidden">
+    <section className="bg-white py-24 overflow-hidden">
       <div className="container">
         <div className="flex flex-col lg:flex-row items-center gap-16">
 
@@ -28,7 +28,7 @@ export default function BodyBrainFeature() {
 
             <div className="space-y-6 mb-10">
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center flex-shrink-0 text-teal-600">
+                <div className="w-10 h-10 rounded-full bg-teal-600/10 flex items-center justify-center flex-shrink-0 text-teal-600">
                   ⚡
                 </div>
                 <div>
@@ -38,7 +38,7 @@ export default function BodyBrainFeature() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center flex-shrink-0 text-teal-600">
+                <div className="w-10 h-10 rounded-full bg-teal-600/10 flex items-center justify-center flex-shrink-0 text-teal-600">
                   🧠
                 </div>
                 <div>
@@ -48,7 +48,7 @@ export default function BodyBrainFeature() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center flex-shrink-0 text-teal-600">
+                <div className="w-10 h-10 rounded-full bg-teal-600/10 flex items-center justify-center flex-shrink-0 text-teal-600">
                   🛡️
                 </div>
                 <div>
@@ -68,7 +68,8 @@ export default function BodyBrainFeature() {
 
           {/* Image Side */}
           <div className="flex-1 order-1 lg:order-2 w-full">
-            <div className="relative aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border-8 border-white transform lg:rotate-3 hover:rotate-0 transition-transform duration-500">
+            <div className="tilt-3d-stage">
+            <div className="tilt-3d relative aspect-square lg:aspect-[4/5] rounded-3xl overflow-hidden border-8 border-white">
               <Image
                 src="/images/body-brain-activity.png"
                 alt="Child participating in Body & Brain movement therapy"
@@ -81,6 +82,7 @@ export default function BodyBrainFeature() {
                 <p className="text-3xl font-serif mb-2">Movement first, then words.</p>
                 <p className="text-teal-200 font-medium">The Body &amp; Brain approach</p>
               </div>
+            </div>
             </div>
           </div>
 

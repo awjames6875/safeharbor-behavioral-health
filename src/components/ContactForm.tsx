@@ -30,7 +30,7 @@ export default function ContactForm({
   }
 
   return (
-    <div className={`bg-white rounded-lg shadow-lg p-6 ${className}`}>
+    <div className={`bg-white rounded-2xl border border-navy-900/10 shadow-[0_12px_32px_-12px_rgba(30,58,138,0.15)] p-6 ${className}`}>
       {formType === 'crisis' && (
         <div className="bg-red-50 border border-red-200 rounded-lg p-4 mb-6">
           <h4 className="text-red-800 font-semibold mb-2">🚨 Crisis Support Available</h4>
@@ -52,7 +52,7 @@ export default function ContactForm({
           <span className="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full font-medium">
             ✓ Same-Week Appointments
           </span>
-          <span className="bg-purple-100 text-purple-800 text-xs px-3 py-1 rounded-full font-medium">
+          <span className="bg-navy-50 text-navy-800 text-xs px-3 py-1 rounded-full font-medium">
             ✓ Free Consultation
           </span>
         </div>

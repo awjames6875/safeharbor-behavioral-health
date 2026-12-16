@@ -1,6 +1,5 @@
 import { Metadata } from 'next'
 import ScrollHarborHero from '@/components/home/ScrollHarborHero'
-import { GlowingEffect } from '@/components/ui/glowing-effect'
 import TrustBar from '@/components/home/TrustBar'
 import AnimatedServicesGrid from '@/components/home/AnimatedServicesGrid'
 import AnimatedStats from '@/components/home/AnimatedStats'
@@ -142,55 +141,36 @@ export default function HomePage() {
       />
       <ScrollHarborHero />
 
-      <section className="bg-cream-50 px-4 py-12">
-        <p className="mx-auto max-w-3xl text-center text-lg text-navy-700">
-          Safe Harbor Behavioral Health offers counseling and recovery support in Tulsa, Oklahoma, for children, teens, and adults. We accept Medicaid/SoonerCare, Blue Cross Blue Shield, Aetna, and United Healthcare, and offer same-week appointments.
-        </p>
+      <section className="bg-cream-50 px-4 py-24">
+        <div className="mx-auto max-w-3xl text-center">
+          <h2 className="mb-6 font-serif text-3xl text-navy-900 md:text-4xl">Care that feels safe, close to home</h2>
+          <p className="text-lg leading-relaxed text-slate-600">
+            Safe Harbor Behavioral Health offers counseling and recovery support in Tulsa, Oklahoma, for children, teens, and adults. We accept Medicaid/SoonerCare, Blue Cross Blue Shield, Aetna, and United Healthcare, and offer same-week appointments.
+          </p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="/contact" className="btn-primary">Schedule an Appointment</a>
+            <a href="tel:918-553-5746" className="btn-secondary">Call (918) 553-5746</a>
+          </div>
+        </div>
       </section>
 
       {/* Three-Path CTA */}
-      <section className="bg-navy-50 py-16 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-navy-900 mb-4">How Can We Help?</h2>
-          <p className="text-navy-700 text-lg mb-10">Choose your path. We&apos;ll take it from there. Same-week appointments available.</p>
-          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-
-            {/* Parents */}
-            <div className="relative rounded-[1.25rem] border-[0.75px] border-slate-200 p-2">
-              <GlowingEffect spread={40} glow={true} disabled={false} proximity={64} inactiveZone={0.01} borderWidth={3} />
-              <a href="/parents" className="relative block bg-white rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow group h-full">
-                <div className="text-4xl mb-4">👨‍👩‍👧</div>
-                <h3 className="text-xl font-bold text-navy-900 mb-2 group-hover:text-teal-600 transition-colors">I&apos;m a Parent</h3>
-                <p className="text-navy-700">Support for children and teens through our Body &amp; Brain program and licensed counselors.</p>
+      <section className="bg-white px-4 py-24">
+        <div className="mx-auto max-w-5xl text-center">
+          <h2 className="mb-4 font-serif text-3xl text-navy-900 md:text-4xl">How Can We Help?</h2>
+          <p className="mx-auto mb-14 max-w-2xl text-lg text-slate-600">Choose your path. We&apos;ll take it from there. Same-week appointments available.</p>
+          <div className="grid gap-6 md:grid-cols-3">
+            {[
+              { href: '/parents', icon: '👨‍👩‍👧', title: "I'm a Parent", text: 'Support for children and teens through our Body & Brain program and licensed counselors.' },
+              { href: '/services/adult-mental-health', icon: '🙋', title: 'I Need Help', text: 'Adult emotional wellness support and drug and alcohol counseling. Medicaid, BCBS, and Aetna accepted. Zoom sessions statewide. Same-week appointments.' },
+              { href: '/partners', icon: '🏢', title: "I'm an Organization", text: 'Partner with us to bring behavioral health directly to your facility. We fund your program.' },
+            ].map((path) => (
+              <a key={path.href} href={path.href} className="soft-card group block text-left">
+                <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-teal-600/10 text-2xl">{path.icon}</div>
+                <h3 className="mb-2 font-serif text-xl text-navy-900 transition-colors duration-[600ms] group-hover:text-teal-600">{path.title}</h3>
+                <p className="leading-relaxed text-slate-600">{path.text}</p>
               </a>
-            </div>
-
-            {/* Adults / Recovery */}
-            <div className="relative rounded-[1.25rem] border-[0.75px] border-slate-200 p-2">
-              <GlowingEffect spread={40} glow={true} disabled={false} proximity={64} inactiveZone={0.01} borderWidth={3} />
-              <a href="/services/adult-mental-health" className="relative block bg-white rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow group h-full">
-                <div className="text-4xl mb-4">🙋</div>
-                <h3 className="text-xl font-bold text-navy-900 mb-2 group-hover:text-teal-600 transition-colors">I Need Help</h3>
-                <p className="text-navy-700">Adult emotional wellness support and drug and alcohol counseling. Medicaid, BCBS, and Aetna accepted. Zoom sessions statewide. Same-week appointments.</p>
-              </a>
-            </div>
-
-            {/* Partners */}
-            <div className="relative rounded-[1.25rem] border-[0.75px] border-slate-200 p-2">
-              <GlowingEffect spread={40} glow={true} disabled={false} proximity={64} inactiveZone={0.01} borderWidth={3} />
-              <a href="/partners" className="relative block bg-white rounded-xl p-8 shadow-sm hover:shadow-md transition-shadow group h-full">
-                <div className="text-4xl mb-4">🏢</div>
-                <h3 className="text-xl font-bold text-navy-900 mb-2 group-hover:text-teal-600 transition-colors">I&apos;m an Organization</h3>
-                <p className="text-navy-700">Partner with us to bring behavioral health directly to your facility. We fund your program.</p>
-              </a>
-            </div>
-
-          </div>
-
-          {/* Urgency bar */}
-          <div className="mt-10 inline-flex items-center gap-3 bg-teal-600 text-white px-6 py-3 rounded-full text-sm font-semibold">
-            <span>📅</span>
-            <span>Same-week appointments available — Call (918) 553-5746</span>
+            ))}
           </div>
         </div>
       </section>

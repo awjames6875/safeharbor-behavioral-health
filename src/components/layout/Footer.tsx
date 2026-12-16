@@ -3,7 +3,7 @@ import Link from 'next/link'
 export default function Footer() {
   return (
     <footer className="bg-navy-900 text-white border-t border-navy-800">
-      <div className="container mx-auto px-4 py-16">
+      <div className="container mx-auto px-4 py-24">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
             <div className="flex items-center space-x-3 mb-6">
@@ -15,10 +15,10 @@ export default function Footer() {
                 <p className="text-xs text-teal-200 tracking-wide uppercase">Behavioral Health</p>
               </div>
             </div>
-            <p className="text-navy-100 text-sm leading-relaxed mb-6">
+            <p className="text-navy-100 text-base leading-relaxed mb-6">
               Providing compassionate, evidence-based mental health care to children, teens, and families in the Tulsa community.
             </p>
-            <div className="bg-navy-800/50 rounded-xl p-4 border border-navy-700">
+            <div className="bg-white/5 rounded-2xl p-4 border border-white/10">
               <p className="text-red-300 text-xs font-bold uppercase tracking-wider mb-1">Crisis Help 24/7</p>
               <a href="tel:988" className="text-2xl font-bold hover:text-white transition-colors flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
@@ -31,12 +31,12 @@ export default function Footer() {
             <h4 className="text-lg font-serif font-semibold mb-6 text-teal-100">Services</h4>
             <ul className="space-y-3 text-navy-100">
               <li>
-                <Link href="/services/individual-therapy" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/services/individual-therapy" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   Individual Therapy
                 </Link>
               </li>
               <li>
-                <Link href="/services/group-therapy" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/services/group-therapy" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   Group Therapy
                 </Link>
               </li>
@@ -47,22 +47,22 @@ export default function Footer() {
             <h4 className="text-lg font-serif font-semibold mb-6 text-teal-100">Quick Links</h4>
             <ul className="space-y-3 text-navy-100">
               <li>
-                <Link href="/about" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/about" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/programs/body-brain" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/programs/body-brain" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   Body-Brain Program
                 </Link>
               </li>
               <li>
-                <Link href="/locations" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/locations" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   Our Locations
                 </Link>
               </li>
               <li>
-                <Link href="/resources/crisis-help" className="hover:text-white hover:translate-x-1 transition-all inline-block">
+                <Link href="/resources/crisis-help" className="hover:text-white py-1 transition-colors duration-[600ms] inline-block">
                   Crisis Resources
                 </Link>
               </li>
@@ -87,7 +87,8 @@ export default function Footer() {
                   <a href="tel:918-553-5746" className="text-lg font-bold text-white hover:text-teal-300 transition-colors">
                     (918) 553-5746
                   </a>
-                  <p className="text-xs text-teal-400 mt-1">We Accept Medicaid</p>
+                  <p className="text-xs text-teal-200 mt-1">We Accept Medicaid &amp; SoonerCare</p>
+                  <p className="text-sm text-navy-100 mt-2">Mon-Fri 8am-6pm, Sat 9am-2pm</p>
                 </div>
               </li>
               <li className="flex items-start">
@@ -102,7 +103,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-navy-800 mt-12 pt-8 text-center text-navy-300 text-sm">
+        <div className="border-t border-navy-800 mt-12 pt-8 text-center text-navy-100 text-sm">
           <p className="mb-4">&copy; {new Date().getFullYear()} Safe Harbor Behavioral Health. All rights reserved.</p>
           <div className="flex justify-center space-x-6">
             <Link href="/privacy" className="hover:text-white transition-colors">

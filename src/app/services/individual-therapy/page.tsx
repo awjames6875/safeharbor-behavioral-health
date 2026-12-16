@@ -155,9 +155,9 @@ export default function IndividualTherapyPage() {
         }}
       />
       <div className="min-h-screen">
-      <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-16">
+      <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-4">Individual Therapy</h1>
+          <h1 className="page-banner-title text-4xl font-bold mb-4">Individual Therapy</h1>
           <p className="text-xl opacity-95 max-w-2xl">
             Personalized, one-on-one counseling to help you overcome challenges and achieve your mental health goals.
           </p>
@@ -181,19 +181,19 @@ export default function IndividualTherapyPage() {
 
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">Therapeutic Approaches We Use</h3>
               <div className="space-y-3 mb-8">
-                <div className="border-l-4 border-primary-500 pl-4">
+                <div className="border border-navy-900/10 pl-4">
                   <h4 className="font-semibold text-gray-900">Cognitive Behavioral Therapy (CBT)</h4>
                   <p className="text-gray-600">Identify and change negative thought patterns and behaviors.</p>
                 </div>
-                <div className="border-l-4 border-primary-500 pl-4">
+                <div className="border border-navy-900/10 pl-4">
                   <h4 className="font-semibold text-gray-900">Dialectical Behavior Therapy (DBT)</h4>
                   <p className="text-gray-600">Learn skills for emotional regulation and interpersonal effectiveness.</p>
                 </div>
-                <div className="border-l-4 border-primary-500 pl-4">
+                <div className="border border-navy-900/10 pl-4">
                   <h4 className="font-semibold text-gray-900">EMDR</h4>
                   <p className="text-gray-600">Process and heal from trauma and distressing memories.</p>
                 </div>
-                <div className="border-l-4 border-primary-500 pl-4">
+                <div className="border border-navy-900/10 pl-4">
                   <h4 className="font-semibold text-gray-900">Mindfulness-Based Therapy</h4>
                   <p className="text-gray-600">Develop present-moment awareness and reduce stress.</p>
                 </div>

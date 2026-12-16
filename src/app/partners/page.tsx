@@ -11,10 +11,10 @@ export default function PartnersPage() {
   return (
     <main className="bg-white">
       {/* Hero */}
-      <section className="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 text-white pt-44 pb-20 px-4">
+      <section className="bg-gradient-to-br from-navy-900 via-navy-800 to-navy-700 text-white pt-44 pb-20 px-4 page-banner">
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-teal-500 font-semibold uppercase tracking-widest mb-4">For Daycares, Gyms &amp; Youth Programs</p>
-          <h1 className="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+          <h1 className="page-banner-title text-4xl md:text-6xl font-extrabold leading-tight mb-6">
             You Have The Space.<br />We Bring The <span className="text-teal-500">Program.</span>
           </h1>
           <p className="text-xl md:text-2xl text-navy-100 max-w-2xl mx-auto mb-4">
@@ -78,7 +78,7 @@ export default function PartnersPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
-            <div className="bg-white rounded-xl p-6 shadow-sm border-l-4 border-red-500">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-navy-900/10">
               <h3 className="text-xl font-bold text-navy-900 mb-2">📉 The Numbers Are Devastating</h3>
               <ul className="text-navy-700 space-y-2">
                 <li>• <strong>400+</strong> centers closed since Nov 2024</li>
@@ -88,7 +88,7 @@ export default function PartnersPage() {
                 <li>• Staff pay as low as <strong>$11/hour</strong> — can&apos;t compete</li>
               </ul>
             </div>
-            <div className="bg-white rounded-xl p-6 shadow-sm border-l-4 border-red-500">
+            <div className="bg-white rounded-xl p-6 shadow-sm border border-navy-900/10">
               <h3 className="text-xl font-bold text-navy-900 mb-2">🔍 Why It&apos;s Happening</h3>
               <ul className="text-navy-700 space-y-2">
                 <li>• Federal pandemic funding <strong>expired</strong></li>

@@ -30,32 +30,26 @@ export default function FloatingActions() {
       icon: '📞',
       label: 'Call Now',
       href: 'tel:918-553-5746',
-      color: 'from-green-500 to-emerald-500'
-    },
-    {
-      icon: '💬',
-      label: 'Live Chat',
-      onClick: () => alert('Chat feature coming soon!'),
-      color: 'from-blue-500 to-indigo-500'
+      color: 'from-teal-500 to-teal-600'
     },
     {
       icon: '📅',
       label: 'Schedule',
       href: '/contact',
-      color: 'from-purple-500 to-pink-500'
+      color: 'from-navy-700 to-navy-900'
     },
     {
       icon: '🆘',
       label: 'Crisis Help',
       href: '/resources/crisis-help',
-      color: 'from-red-500 to-orange-500'
+      color: 'from-navy-800 to-navy-900'
     }
   ]
 
   return (
     <>
       {/* Floating Action Button */}
-      <div className="fixed bottom-6 right-6 z-50">
+      <div className="fixed bottom-6 right-6 z-50 hidden lg:block">
         {/* Action Items */}
         {isOpen && (
           <div className="absolute bottom-20 right-0 space-y-3">
@@ -63,7 +57,6 @@ export default function FloatingActions() {
               <a
                 key={index}
                 href={action.href}
-                onClick={action.onClick}
                 className="flex items-center justify-end group"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
@@ -81,10 +74,10 @@ export default function FloatingActions() {
         {/* Main FAB */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className={`w-16 h-16 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full shadow-2xl flex items-center justify-center text-white relative overflow-hidden group hover:scale-110 active:scale-95 transition-transform ${isOpen ? 'rotate-45' : ''}`}
+          className={`w-16 h-16 bg-gradient-to-br from-teal-500 to-navy-700 rounded-full shadow-2xl flex items-center justify-center text-white relative overflow-hidden group hover:scale-110 active:scale-95 transition-transform ${isOpen ? 'rotate-45' : ''}`}
         >
           {/* Pulse Effect */}
-          <div className="absolute inset-0 bg-gradient-to-br from-teal-500 to-blue-600 rounded-full animate-ping" />
+          <div className="absolute inset-0 bg-gradient-to-br from-teal-500 to-navy-700 rounded-full animate-ping" />
           
           {/* Icon */}
           <svg className="w-8 h-8 relative z-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -95,8 +88,8 @@ export default function FloatingActions() {
 
       {/* Chat Bubble */}
       {showChat && !isOpen && !isStoryOnScreen && (
-        <div className="fixed bottom-28 right-6 z-40">
-          <div className="relative animate-bounce">
+        <div className="fixed bottom-28 right-6 z-40 hidden lg:block">
+          <div className="relative">
             <div className="bg-white rounded-2xl shadow-2xl p-4 max-w-xs">
               <button
                 onClick={() => setShowChat(false)}
@@ -108,7 +101,7 @@ export default function FloatingActions() {
                 Need help? We're here! 💚
               </p>
               <p className="text-xs text-gray-600">
-                Click to chat, call, or schedule
+                Call or schedule a visit
               </p>
             </div>
             <div className="absolute -bottom-2 right-8 w-4 h-4 bg-white transform rotate-45" />

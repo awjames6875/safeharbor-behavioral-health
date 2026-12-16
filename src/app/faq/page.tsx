@@ -88,12 +88,12 @@ export default function FAQPage() {
       />
 
       {/* Hero */}
-      <section className="bg-navy-900 text-white py-16 px-4">
+      <section className="bg-navy-900 text-white py-16 px-4 page-banner">
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-teal-400 text-sm font-semibold uppercase tracking-widest mb-3">
             Frequently Asked Questions
           </p>
-          <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
+          <h1 className="page-banner-title text-4xl md:text-5xl font-extrabold mb-4">
             Questions About Safe Harbor
           </h1>
           <p className="text-navy-200 text-lg mb-8">

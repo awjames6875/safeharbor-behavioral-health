@@ -1,4 +1,4 @@
-# Audit fixes 1–2 (branch fix/audit-critical)
+﻿# Audit fixes 1â€“2 (branch fix/audit-critical)
 
 Truth rule: one office phone (918) 553-5746. Canonical host: https://www.safeharborbehavioralhealth.com. Never push to main.
 
@@ -59,7 +59,7 @@ Truth rule: one office phone (918) 553-5746. Canonical host: https://www.safehar
 - [x] client.json (SEO engine): "48 hours"/"48-hour"/United Healthcare no longer banned; United Healthcare added to insurance_live (Cigna stays banned)
 - [x] United Healthcare listed as accepted on the homepage insurance section
 - [x] SafeHarborEasyEnrollment removed: CTAs now go to /contact (contact page button removed), line removed from llms.txt
-- [x] "ages 3–17" (en dash) -> "all ages"
+- [x] "ages 3â€“17" (en dash) -> "all ages"
 - [x] TITLE-3: "SafeHarbor" -> "Safe Harbor" across src (handles, Therapy Portal URL and locations.ts untouched)
 - [x] Blog rewrites proposed in tasks/blog-rewrites.md (not applied)
 
@@ -81,7 +81,7 @@ Truth rule: one office phone (918) 553-5746. Canonical host: https://www.safehar
 - [ ] Not done: rewrite of old posts' psychiatric claims and invented case studies (tasks/blog-rewrites.md); VAPI agent claims until it is live
 
 ## Round 5: adult + recovery pages (from competitor analysis 2026-10-08)
-Why: homepage "Adults / Recovery" card links to /services/adult-mental-health, which 404s. No adult or adult-recovery page exists, so Google has nothing to rank against LifeStance, Valley Hope, Laureate, Parkside, FCS. Facts: NO opioid medication (MAT); IOP unconfirmed — never claim either.
+Why: homepage "Adults / Recovery" card links to /services/adult-mental-health, which 404s. No adult or adult-recovery page exists, so Google has nothing to rank against LifeStance, Valley Hope, Laureate, Parkside, FCS. Facts: NO opioid medication (MAT); IOP unconfirmed â€” never claim either.
 ON HOLD (2026-10-09): Adam asked what IOP is, so IOP is NOT confirmed. Step 2 waits on whether Safe Harbor has ODMHSAS substance-use certification. Step 1 (adult mental health page) can go ahead.
 
 - [x] 1. Create `src/app/services/adult-mental-health/page.tsx` (same structure as the ADHD page): anxiety, depression, trauma, stress, grief, life after incarceration; live insurance; Zoom statewide; same-week
@@ -154,11 +154,30 @@ Conflicted files:
 - [ ] 2. `git merge origin/main` on this branch (no push yet)
 - [ ] 3. Resolve the 11 content conflicts, one file at a time, showing Adam each diff summary
 - [ ] 4. Resolve the 2 modify/delete conflicts (keep deleted)
-- [ ] 5. grep for leftover `<<<<<<<`, `EasyEnrollment`, fake phones, "all ages"
-- [ ] 6. `npm run build` passes
-- [ ] 7. Commit the merge, `git stash pop`, check nothing unrelated got staged
+- [x] 5. grep for leftover `<<<<<<<`, `EasyEnrollment`, fake phones, "all ages"
+- [x] 6. `npm run build` passes
+- [x] 7. Commit the merge, `git stash pop`, check nothing unrelated got staged
 - [ ] 8. Adam OKs, then push the branch (not main); check PR #2 shows mergeable and Vercel passes
 - [ ] 9. Lighthouse re-check on the preview, then Adam decides on merge
 
 ## Review
 (fill in after the work is done)
+
+
+## 2026-12-16 Impeccable design pass (branch design/impeccable-pass, local only, no push)
+Rules from Adam: keep brand colors (teal, navy, cream tokens in tailwind.config.ts), keep the 3D imagery, DO NOT touch the moving boat series. Off-limits files: src/components/home/ScrollHarborHero.tsx, src/components/ui/scroll-morph-hero.tsx, src/components/home/HeroSection.tsx, public/scroll-harbor/, src/data/locations.ts. 988 banner stays on every page.
+- [x] 1. Phones: Schedule Appointment reachable without opening the menu (sticky bottom bar: Call + Schedule), no overlap with floating buttons (Header.tsx, floating components)
+- [x] 2. Chat bubble: remove the alert('Chat feature coming soon!') button until chat works (FloatingActions.tsx)
+- [x] 3. Page banner titles (Contact, Services, About): white on teal, readable (find the global heading color rule overriding text-white)
+- [x] 4. Nav: fewer top-level items, logo wordmark stays on 2 lines, Locations stays reachable (Header.tsx)
+- [x] 5. AI-look cleanup using brand tokens only: purple gradients to teal/navy, bounce easing to ease-out, left-stripe cards to full soft border
+- [x] 6. Verify: npm run build, npx tsc --noEmit, detector on changed files, Aside look (phone + desktop) at local dev copy, git diff shows off-limits files untouched
+- [x] 7. Commit on branch (stage only my files), Review section here, update memory-bank
+
+
+### Review (2026-12-16)
+**Root cause of unreadable page titles:** globals.css gave h1/h2/h3 their own navy color, which beat the white text set on the banner. Fixed with a scoped rule (`.page-banner .page-banner-title`), not a global heading change, so the boat hero text is unaffected. Applied to 40+ banner pages (services, locations, parents, partners, programs, resources, faq, legal, contact, about, body-brain).
+**Other changes:** sticky phone bar (Call + Schedule); fake "chat coming soon" alert removed; nav cut to 6 top items (Partner With Us under About, Blog under Resources; mobile menu still lists all); purple/pink/orange gradients, bounce easing and left-stripe cards replaced with brand teal/navy/cream, ease-out and soft borders; buttons/cards refined; Body & Brain image now a calm 3D tilt; reduced-motion respected.
+**Untouched (Adam's rules):** ScrollHarborHero, scroll-morph-hero, both HeroSection files, public/scroll-harbor, src/data/locations.ts, fonts, brand colors.
+**Verified:** tsc 0 errors; npm run build passes; impeccable detect = [] (was 95 hits); title-color audit on 15 page types all white; Aside QA desktop + phone OK. Playwright critical suite: 18 pass / 24 fail on the LIVE site and 18 pass / 24 fail locally with the SAME tests failing (old selectors: location pages expect exactly one tel link, contact test expects a native form but the form is a GHL iframe). No new failures from this work.
+**Open for Adam:** (1) home stat "3-17 Ages We Serve" conflicts with the "ages 5 and up" rule; (2) trust bar "24/7 Crisis Support" is only true of 988; (3) voice-agent launcher bubble overlaps text on phones, keep or hide? (4) big gap above the contact form is inside the GoHighLevel form settings; (5) confirm PRODUCT.md; (6) hero's navy side margins are inside the off-limits hero; (7) the 24 old e2e tests need updating (not part of this work). Branch design/impeccable-pass, local only, NOT pushed.

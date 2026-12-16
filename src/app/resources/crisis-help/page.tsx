@@ -3,9 +3,9 @@ export const metadata = { alternates: { canonical: '/resources/crisis-help' } }
 export default function CrisisHelpPage() {
   return (
     <div className="min-h-screen">
-      <section className="bg-red-600 text-white py-16">
+      <section className="bg-red-600 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-4">Crisis Help & Emergency Resources</h1>
+          <h1 className="page-banner-title text-4xl font-bold mb-4">Crisis Help & Emergency Resources</h1>
           <p className="text-xl opacity-95 max-w-2xl">
             If you're in crisis, help is available immediately. You are not alone.
           </p>

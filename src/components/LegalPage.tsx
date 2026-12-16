@@ -15,10 +15,10 @@ interface LegalPageProps {
 export default function LegalPage({ title, lastUpdated, intro, sections }: LegalPageProps) {
   return (
     <div className="min-h-screen bg-white">
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">{title}</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-4">{title}</h1>
             <p className="text-lg opacity-90">Last updated: {lastUpdated}</p>
           </div>
         </div>

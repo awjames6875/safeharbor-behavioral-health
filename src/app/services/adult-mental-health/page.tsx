@@ -45,10 +45,10 @@ export default function AdultMentalHealthPage() {
       ]} />
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Adult Mental Health Support</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">Adult Mental Health Support</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Judgment-free emotional wellness support for adults in Tulsa and across Oklahoma
             </p>

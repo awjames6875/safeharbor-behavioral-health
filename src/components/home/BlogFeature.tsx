@@ -7,19 +7,19 @@ export default function BlogFeature() {
   const displayPosts = featuredPosts.length >= 3 ? featuredPosts : blogPosts.slice(0, 3)
 
   const categories = [
-    { name: 'Child', slug: 'child', color: 'bg-blue-100 text-blue-800' },
-    { name: 'Teen', slug: 'teen', color: 'bg-purple-100 text-purple-800' },
-    { name: 'Parents', slug: 'parents', color: 'bg-green-100 text-green-800' },
-    { name: 'Body & Brain', slug: 'body-brain', color: 'bg-orange-100 text-orange-800' },
+    { name: 'Child', slug: 'child', color: 'bg-teal-600/10 text-teal-600' },
+    { name: 'Teen', slug: 'teen', color: 'bg-navy-100 text-navy-800' },
+    { name: 'Parents', slug: 'parents', color: 'bg-navy-50 text-navy-700' },
+    { name: 'Body & Brain', slug: 'body-brain', color: 'bg-cream-100 text-navy-800' },
   ]
 
   return (
-    <section className="py-16 bg-gradient-to-br from-cream-50 to-teal-50">
+    <section className="py-24 bg-cream-50">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Header */}
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-navy-800 mb-4">
+          <div className="text-center mb-14">
+            <h2 className="font-serif text-3xl md:text-4xl text-navy-900 mb-4">
               Mental Health Resources & Insights
             </h2>
             <p className="text-lg text-navy-600 max-w-3xl mx-auto">
@@ -33,9 +33,9 @@ export default function BlogFeature() {
             {displayPosts.map((post) => (
               <article key={post.slug} className="group">
                 <Link href={`/blog/${post.slug}`}>
-                  <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow h-full">
+                  <div className="soft-card !p-0 overflow-hidden h-full">
                     {/* Article Image/Icon */}
-                    <div className="aspect-video bg-gradient-to-br from-teal-100 to-cream-100 flex items-center justify-center">
+                    <div className="aspect-video bg-teal-600/10 flex items-center justify-center">
                       <div className="text-teal-600 text-5xl">
                         {post.icon}
                       </div>
@@ -84,13 +84,13 @@ export default function BlogFeature() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/blog"
-                className="inline-block bg-teal-500 text-white px-6 py-3 rounded-md hover:bg-teal-600 transition-colors font-medium"
+                className="btn-primary"
               >
                 View All Articles
               </Link>
               <Link
                 href="/contact"
-                className="inline-block border-2 border-teal-500 text-teal-600 px-6 py-3 rounded-md hover:bg-teal-500 hover:text-white transition-colors font-medium"
+                className="btn-secondary"
               >
                 Schedule Consultation
               </Link>
