@@ -46,10 +46,10 @@ export default function ContactForm({
       <div className="mb-6">
         <h3 className="text-2xl font-bold text-navy-800 mb-2">{getFormTitle()}</h3>
         <div className="flex flex-wrap gap-2 mb-4">
-          <span className="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-medium">
+          <span className="bg-teal-50 text-teal-700 text-xs px-3 py-1 rounded-full font-medium">
             ✓ Medicaid & SoonerCare Accepted
           </span>
-          <span className="bg-blue-100 text-blue-800 text-xs px-3 py-1 rounded-full font-medium">
+          <span className="bg-navy-50 text-navy-800 text-xs px-3 py-1 rounded-full font-medium">
             ✓ Same-Week Appointments
           </span>
           <span className="bg-navy-50 text-navy-800 text-xs px-3 py-1 rounded-full font-medium">

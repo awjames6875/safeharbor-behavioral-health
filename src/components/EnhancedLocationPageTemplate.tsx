@@ -231,7 +231,7 @@ export default function EnhancedLocationPageTemplate({ location }: EnhancedLocat
                     <p className="text-gray-700 text-sm mb-3">
                       Immediate support for mental health crises, suicidal thoughts, and emergency situations.
                     </p>
-                    <p className="text-xs text-teal-600 font-medium">✓ 24/7 Support Available</p>
+                    <p className="text-xs text-teal-600 font-medium">✓ 988 is free and open 24/7</p>
                   </div>
 
                   <div className="bg-teal-50 rounded-lg p-6">

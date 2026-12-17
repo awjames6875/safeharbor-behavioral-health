@@ -176,7 +176,7 @@ export default function VoiceAgent() {
         const lower = input.toLowerCase();
 
         if (lower.includes('crisis') || lower.includes('suicide') || lower.includes('hurt myself') || lower.includes('end my life')) {
-            return "I'm here for you. If you're in crisis, please call 988 (Suicide & Crisis Lifeline) immediately - they're available 24/7. You can also call Safe Harbor's crisis line at (918) 553-5746. You're not alone, and help is available right now.";
+            return "I'm here for you. If you're in crisis, please call 988 (Suicide & Crisis Lifeline) immediately - they're available 24/7. You're not alone, and help is available right now.";
         }
 
         if (lower.includes('book') || lower.includes('appointment') || lower.includes('schedule')) {
@@ -196,7 +196,7 @@ export default function VoiceAgent() {
         }
 
         if (lower.includes('hour') || lower.includes('open') || lower.includes('when')) {
-            return "We're open Monday-Friday 8:00 AM - 6:00 PM and Saturday 9:00 AM - 2:00 PM. For crisis support, we're available 24/7 at (918) 553-5746.";
+            return "We're open Monday-Friday 8:00 AM - 6:00 PM and Saturday 9:00 AM - 2:00 PM. In a crisis, call or text 988 any time, day or night.";
         }
 
         if (lower.includes('location') || lower.includes('where') || lower.includes('address')) {

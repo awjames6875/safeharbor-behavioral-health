@@ -37,8 +37,8 @@ export default function TrustBadges({ variant = 'horizontal', className = '' }: 
     },
     {
       icon: '📱',
-      title: '24/7 Crisis Support',
-      subtitle: 'Always here to help'
+      title: 'Crisis Line: Call 988',
+      subtitle: 'Free, any time of day'
     }
   ];
 

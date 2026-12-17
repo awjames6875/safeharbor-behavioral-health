@@ -5,8 +5,8 @@ import CountUp from 'react-countup'
 
 const stats = [
   {
-    number: 3,
-    suffix: '–17',
+    number: 5,
+    suffix: '+',
     label: 'Ages We Serve',
     icon: '🧒',
   },

@@ -77,7 +77,7 @@ export default function ContactSection() {
               {/* Crisis line: calm secondary card */}
               <div className="soft-card mb-6 !p-6">
                 <h3 className="font-serif text-xl text-navy-900 mb-2">
-                  Crisis Support Available 24/7
+                  In a Crisis? Call or Text 988
                 </h3>
                 <p className="text-slate-600 mb-4">
                   If your child is in immediate danger, don&apos;t wait.

@@ -2,7 +2,7 @@ export default function TrustBar() {
   const trustItems = [
     { icon: '✓', text: 'Medicaid Accepted' },
     { icon: '📅', text: 'Same Week Appointments' },
-    { icon: '🆘', text: '24/7 Crisis Support' },
+    { icon: '🆘', text: 'Crisis Line: Call 988' },
     { icon: '🛡️', text: 'HIPAA Compliant' },
   ]
 
