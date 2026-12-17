@@ -137,7 +137,7 @@ export const CircularTestimonials = React.memo(({
             zIndex: 1,
             opacity: 0,
             pointerEvents: "none",
-            transition: "all 0.8s cubic-bezier(.4,2,.3,1)",
+            transition: "all 0.8s cubic-bezier(0.22,1,0.36,1)",
         };
 
         if (isActive) {
@@ -146,23 +146,23 @@ export const CircularTestimonials = React.memo(({
                 opacity: 1,
                 pointerEvents: "auto",
                 transform: `translateX(0px) translateY(0px) scale(1) rotateY(0deg)`,
-                transition: "all 0.8s cubic-bezier(.4,2,.3,1)",
+                transition: "all 0.8s cubic-bezier(0.22,1,0.36,1)",
             };
         } else if (isLeft) {
             style = {
                 zIndex: 2,
                 opacity: 1,
                 pointerEvents: "auto",
-                transform: `translateX(-${gap}px) translateY(-${maxStickUp}px) scale(0.85) rotateY(15deg)`,
-                transition: "all 0.8s cubic-bezier(.4,2,.3,1)",
+                transform: `translateX(-${gap}px) translateY(-${maxStickUp}px) scale(0.85) rotateY(8deg)`,
+                transition: "all 0.8s cubic-bezier(0.22,1,0.36,1)",
             };
         } else if (isRight) {
             style = {
                 zIndex: 2,
                 opacity: 1,
                 pointerEvents: "auto",
-                transform: `translateX(${gap}px) translateY(-${maxStickUp}px) scale(0.85) rotateY(-15deg)`,
-                transition: "all 0.8s cubic-bezier(.4,2,.3,1)",
+                transform: `translateX(${gap}px) translateY(-${maxStickUp}px) scale(0.85) rotateY(-8deg)`,
+                transition: "all 0.8s cubic-bezier(0.22,1,0.36,1)",
             };
         }
 
@@ -290,13 +290,16 @@ export const CircularTestimonials = React.memo(({
           height: 24rem;
           perspective: 1000px;
         }
+        @media (prefers-reduced-motion: reduce) {
+          .testimonial-image { transform: none !important; transition: none !important; }
+        }
         .testimonial-image {
           position: absolute;
           width: 100%;
           height: 100%;
           object-fit: cover;
           border-radius: 1.5rem;
-          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 2px 4px rgba(30, 58, 138, 0.08), 0 18px 40px -14px rgba(30, 58, 138, 0.25);
         }
         .testimonial-content {
           display: flex;

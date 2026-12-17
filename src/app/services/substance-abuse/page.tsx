@@ -27,10 +27,10 @@ export default function SubstanceAbusePage() {
         { position: 3, name: "Drug & Alcohol Counseling", item: "https://www.safeharborbehavioralhealth.com/services/substance-abuse" },
       ]} />
     <div className="min-h-screen bg-white">
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Drug & Alcohol Counseling</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">Drug & Alcohol Counseling</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Substance use assessments and outpatient counseling for ages 5 and up, with a licensed counselor and a practical plan for lasting recovery.
             </p>

@@ -34,9 +34,9 @@ export default function LocationsPage() {
 
   return (
     <div className="min-h-screen">
-      <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white pt-44 pb-16">
+      <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white pt-44 pb-16 page-banner">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-4">Our Locations</h1>
+          <h1 className="page-banner-title text-4xl font-bold mb-4">Our Locations</h1>
           <p className="text-xl opacity-95 max-w-2xl">
             Convenient locations throughout the Tulsa area to serve you better.
           </p>

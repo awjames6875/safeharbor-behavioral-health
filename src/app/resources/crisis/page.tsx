@@ -28,10 +28,10 @@ export default function CrisisResourcesPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-red-600 to-red-700 text-white py-16">
+      <section className="bg-gradient-to-r from-red-600 to-red-700 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">
               Mental Health Crisis Help in Tulsa
             </h1>
             <p className="text-xl md:text-2xl mb-8 opacity-95">
@@ -79,7 +79,7 @@ export default function CrisisResourcesPage() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {/* 988 Crisis Line */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-red-600">
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
                 <h3 className="text-xl font-bold text-red-600 mb-2">988 Suicide & Crisis Lifeline</h3>
                 <p className="text-gray-600 mb-4">Free, confidential crisis counseling 24/7</p>
                 <a href="tel:988" className="block bg-red-600 text-white text-center py-3 px-4 rounded-md hover:bg-red-700 transition-colors font-semibold">
@@ -88,7 +88,7 @@ export default function CrisisResourcesPage() {
               </div>
 
               {/* Safe Harbor Crisis Line */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-teal-600">
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
                 <h3 className="text-xl font-bold text-teal-600 mb-2">Safe Harbor Crisis Line</h3>
                 <p className="text-gray-600 mb-4">Direct access to our crisis specialists</p>
                 <a href="tel:9185535746" className="block bg-teal-600 text-white text-center py-3 px-4 rounded-md hover:bg-teal-700 transition-colors font-semibold">
@@ -97,7 +97,7 @@ export default function CrisisResourcesPage() {
               </div>
 
               {/* COPES Tulsa */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-blue-600">
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
                 <h3 className="text-xl font-bold text-blue-600 mb-2">COPES Tulsa</h3>
                 <p className="text-gray-600 mb-4">Comprehensive psychiatric emergency services</p>
                 <a href="tel:9187444800" className="block bg-blue-600 text-white text-center py-3 px-4 rounded-md hover:bg-blue-700 transition-colors font-semibold">
@@ -106,16 +106,16 @@ export default function CrisisResourcesPage() {
               </div>
 
               {/* Trevor Project */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-purple-600">
-                <h3 className="text-xl font-bold text-purple-600 mb-2">Trevor Project (LGBTQ)</h3>
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
+                <h3 className="text-xl font-bold text-teal-700 mb-2">Trevor Project (LGBTQ)</h3>
                 <p className="text-gray-600 mb-4">Crisis support for LGBTQ youth</p>
-                <a href="tel:18664887386" className="block bg-purple-600 text-white text-center py-3 px-4 rounded-md hover:bg-purple-700 transition-colors font-semibold">
+                <a href="tel:18664887386" className="block bg-teal-600 text-white text-center py-3 px-4 rounded-md hover:bg-teal-700 transition-colors font-semibold">
                   1-866-488-7386
                 </a>
               </div>
 
               {/* Crisis Text Line */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-green-600">
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
                 <h3 className="text-xl font-bold text-green-600 mb-2">Crisis Text Line</h3>
                 <p className="text-gray-600 mb-4">Text with a trained crisis counselor</p>
                 <a href="sms:741741" className="block bg-green-600 text-white text-center py-3 px-4 rounded-md hover:bg-green-700 transition-colors font-semibold">
@@ -124,7 +124,7 @@ export default function CrisisResourcesPage() {
               </div>
 
               {/* Emergency Services */}
-              <div className="bg-white rounded-lg p-6 shadow-md border-l-4 border-red-800">
+              <div className="bg-white rounded-lg p-6 shadow-md border border-navy-900/10">
                 <h3 className="text-xl font-bold text-red-800 mb-2">Emergency Services</h3>
                 <p className="text-gray-600 mb-4">For immediate danger or medical emergency</p>
                 <a href="tel:911" className="block bg-red-800 text-white text-center py-3 px-4 rounded-md hover:bg-red-900 transition-colors font-semibold">
@@ -238,7 +238,7 @@ export default function CrisisResourcesPage() {
             </div>
 
             {/* When to Seek Help */}
-            <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 mb-8">
+            <div className="bg-yellow-50 border border-navy-900/10 p-6 mb-8">
               <h3 className="text-2xl font-bold text-yellow-800 mb-4">When to Seek Immediate Help</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
@@ -308,7 +308,7 @@ export default function CrisisResourcesPage() {
                       <p className="text-gray-600">(918) 502-6000</p>
                     </div>
                   </div>
-                  <div className="border-l-4 border-teal-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-semibold text-gray-800 mb-2">Pediatric Psychiatric Services:</h4>
                     <ul className="text-gray-600 space-y-1">
                       <li>• 24/7 pediatric emergency care</li>
@@ -338,7 +338,7 @@ export default function CrisisResourcesPage() {
                       <p className="text-gray-600">(918) 579-1000</p>
                     </div>
                   </div>
-                  <div className="border-l-4 border-teal-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-semibold text-gray-800 mb-2">Youth Crisis Stabilization:</h4>
                     <ul className="text-gray-600 space-y-1">
                       <li>• Emergency psychiatric evaluations</li>
@@ -368,7 +368,7 @@ export default function CrisisResourcesPage() {
                       <p className="text-gray-600">(918) 744-2345</p>
                     </div>
                   </div>
-                  <div className="border-l-4 border-teal-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-semibold text-gray-800 mb-2">Pediatric Emergency Services:</h4>
                     <ul className="text-gray-600 space-y-1">
                       <li>• Pediatric emergency department</li>
@@ -377,9 +377,9 @@ export default function CrisisResourcesPage() {
                       <li>• Family support services</li>
                     </ul>
                   </div>
-                  <div className="bg-purple-50 p-3 rounded">
-                    <h4 className="font-semibold text-purple-800 mb-1">Family Support:</h4>
-                    <p className="text-sm text-purple-700">
+                  <div className="bg-teal-50 p-3 rounded">
+                    <h4 className="font-semibold text-teal-800 mb-1">Family Support:</h4>
+                    <p className="text-sm text-navy-800">
                       Family waiting areas designed for comfort. Chaplain services available. 
                       Discharge planning specialists on staff.
                     </p>
@@ -398,7 +398,7 @@ export default function CrisisResourcesPage() {
                       <p className="text-gray-600">(918) 588-2300</p>
                     </div>
                   </div>
-                  <div className="border-l-4 border-teal-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-semibold text-gray-800 mb-2">Psychiatric Emergency Services:</h4>
                     <ul className="text-gray-600 space-y-1">
                       <li>• Adult and pediatric psychiatric care</li>
@@ -441,7 +441,7 @@ export default function CrisisResourcesPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-navy-900 mb-8">What to Do If Your Child is Suicidal</h2>
             
-            <div className="bg-red-50 border-l-4 border-red-600 p-6 mb-8">
+            <div className="bg-red-50 border border-navy-900/10 p-6 mb-8">
               <h3 className="text-xl font-bold text-red-800 mb-4">Take Every Threat Seriously</h3>
               <p className="text-gray-700">
                 Even if your child has talked about suicide before, or if you think they're "just seeking attention," 
@@ -582,7 +582,7 @@ export default function CrisisResourcesPage() {
 
               <div className="space-y-8">
                 {/* Warning Signs */}
-                <div className="border-l-4 border-yellow-400 pl-6">
+                <div className="border border-navy-900/10 pl-6">
                   <h3 className="text-xl font-bold text-gray-800 mb-3">1. Warning Signs to Watch For</h3>
                   <p className="text-gray-600 mb-3">Help your child identify their personal warning signs:</p>
                   <div className="bg-yellow-50 p-4 rounded">
@@ -597,7 +597,7 @@ export default function CrisisResourcesPage() {
                 </div>
 
                 {/* Coping Strategies */}
-                <div className="border-l-4 border-green-400 pl-6">
+                <div className="border border-navy-900/10 pl-6">
                   <h3 className="text-xl font-bold text-gray-800 mb-3">2. Coping Strategies I Can Use</h3>
                   <p className="text-gray-600 mb-3">Things your child can do on their own to feel better:</p>
                   <div className="bg-green-50 p-4 rounded">
@@ -612,7 +612,7 @@ export default function CrisisResourcesPage() {
                 </div>
 
                 {/* People to Call */}
-                <div className="border-l-4 border-blue-400 pl-6">
+                <div className="border border-navy-900/10 pl-6">
                   <h3 className="text-xl font-bold text-gray-800 mb-3">3. People I Can Call for Support</h3>
                   <div className="bg-blue-50 p-4 rounded">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -635,9 +635,9 @@ export default function CrisisResourcesPage() {
                 </div>
 
                 {/* Professionals */}
-                <div className="border-l-4 border-purple-400 pl-6">
+                <div className="border border-navy-900/10 pl-6">
                   <h3 className="text-xl font-bold text-gray-800 mb-3">4. Mental Health Professionals to Contact</h3>
-                  <div className="bg-purple-50 p-4 rounded">
+                  <div className="bg-teal-50 p-4 rounded">
                     <p className="font-semibold">Therapist: ___________________________</p>
                     <p>Phone: ___________________________________</p>
                     <br />
@@ -650,7 +650,7 @@ export default function CrisisResourcesPage() {
                 </div>
 
                 {/* Safe Environment */}
-                <div className="border-l-4 border-red-400 pl-6">
+                <div className="border border-navy-900/10 pl-6">
                   <h3 className="text-xl font-bold text-gray-800 mb-3">5. Making the Environment Safe</h3>
                   <div className="bg-red-50 p-4 rounded">
                     <p className="text-gray-700 mb-3">Items removed or secured:</p>
@@ -839,7 +839,7 @@ export default function CrisisResourcesPage() {
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                  <div className="border-l-4 border-teal-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-2">Child/Teen Specialists in Tulsa:</h4>
                     <ul className="space-y-2 text-gray-600 text-sm">
                       <li>• Safe Harbor Behavioral Health - (918) 553-5746</li>
@@ -849,7 +849,7 @@ export default function CrisisResourcesPage() {
                       <li>• Saint Francis Behavioral Health - (918) 494-2100</li>
                     </ul>
                   </div>
-                  <div className="border-l-4 border-blue-200 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-2">Questions to Ask Providers:</h4>
                     <ul className="space-y-2 text-gray-600 text-sm">
                       <li>• Experience with youth crisis recovery</li>
@@ -909,7 +909,7 @@ export default function CrisisResourcesPage() {
                 </p>
                 
                 <div className="space-y-4">
-                  <div className="border-l-4 border-yellow-300 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-2">Before Returning to School:</h4>
                     <ul className="space-y-1 text-gray-600 text-sm">
                       <li>• Get clearance from mental health provider</li>
@@ -920,7 +920,7 @@ export default function CrisisResourcesPage() {
                     </ul>
                   </div>
                   
-                  <div className="border-l-4 border-green-300 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-2">School Support Options:</h4>
                     <ul className="space-y-1 text-gray-600 text-sm">
                       <li>• Modified schedule or reduced course load</li>
@@ -943,7 +943,7 @@ export default function CrisisResourcesPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-navy-900 mb-8">Support for Parents and Caregivers</h2>
             
-            <div className="bg-blue-50 border-l-4 border-blue-500 p-6 mb-8">
+            <div className="bg-blue-50 border border-navy-900/10 p-6 mb-8">
               <h3 className="text-xl font-bold text-blue-800 mb-3">You Matter Too</h3>
               <p className="text-gray-700">
                 Caring for a child in mental health crisis is emotionally and physically exhausting. Taking care of 
@@ -1098,7 +1098,7 @@ export default function CrisisResourcesPage() {
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="border-l-4 border-green-300 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-3">Emotional Resilience Skills:</h4>
                     <ul className="space-y-2 text-gray-600">
                       <li>• Teaching emotion identification and naming</li>
@@ -1109,7 +1109,7 @@ export default function CrisisResourcesPage() {
                       <li>• Developing self-compassion</li>
                     </ul>
                   </div>
-                  <div className="border-l-4 border-blue-300 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-3">Social Resilience Skills:</h4>
                     <ul className="space-y-2 text-gray-600">
                       <li>• Building strong, supportive relationships</li>
@@ -1231,7 +1231,7 @@ export default function CrisisResourcesPage() {
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="border-l-4 border-green-400 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-3">Daily Check-ins (5 minutes):</h4>
                     <ul className="space-y-2 text-gray-600">
                       <li>• "How are you feeling today?" (1-10 scale)</li>
@@ -1241,7 +1241,7 @@ export default function CrisisResourcesPage() {
                       <li>• "Is there anything you need help with?"</li>
                     </ul>
                   </div>
-                  <div className="border-l-4 border-blue-400 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h4 className="font-bold text-gray-800 mb-3">Weekly Deeper Check-ins (15-20 minutes):</h4>
                     <ul className="space-y-2 text-gray-600">
                       <li>• Review the week's ups and downs</li>

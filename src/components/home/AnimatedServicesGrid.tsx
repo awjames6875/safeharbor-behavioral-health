@@ -2,7 +2,6 @@
 
 import React from 'react'
 import Link from 'next/link'
-import { GlowingEffect } from '@/components/ui/glowing-effect'
 
 const services = [
   {
@@ -45,7 +44,7 @@ const services = [
 
 export default function AnimatedServicesGrid() {
   return (
-    <section className="section-padding bg-white">
+    <section className="bg-cream-50 py-24">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl font-serif text-navy-900 mb-6">
@@ -56,44 +55,29 @@ export default function AnimatedServicesGrid() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service, index) => (
-            <li key={index} className="min-h-[14rem] list-none">
-              <div className="relative h-full rounded-[1.25rem] border-[0.75px] border-slate-200 p-2 md:rounded-[1.5rem] md:p-3">
-                <GlowingEffect
-                  spread={40}
-                  glow={true}
-                  disabled={false}
-                  proximity={64}
-                  inactiveZone={0.01}
-                  borderWidth={3}
-                />
-                <Link
-                  href={service.link}
-                  className="relative flex h-full flex-col justify-between gap-4 overflow-hidden rounded-xl border-[0.75px] border-slate-100 bg-white p-6 shadow-sm group hover:-translate-y-1 transition-all duration-300"
-                >
-                  <div className="w-14 h-14 bg-teal-50 rounded-2xl flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-300">
-                    {service.icon}
+        <ul className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {services.map((service) => (
+            <li key={service.title} className="list-none">
+              <Link href={service.link} className="soft-card group flex h-full flex-col gap-4">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600/10 text-3xl">
+                  {service.icon}
+                </div>
+                <div>
+                  <h3 className="mb-3 font-serif text-xl text-navy-900 transition-colors duration-[600ms] group-hover:text-teal-600">
+                    {service.title}
+                  </h3>
+                  <p className="mb-4 leading-relaxed text-slate-600">{service.description}</p>
+                  <div className="flex items-center text-sm font-medium text-teal-600">
+                    Learn More
+                    <svg className="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
                   </div>
-                  <div>
-                    <h3 className="text-xl font-serif text-navy-900 mb-3 group-hover:text-teal-600 transition-colors">
-                      {service.title}
-                    </h3>
-                    <p className="text-slate-600 leading-relaxed mb-4">
-                      {service.description}
-                    </p>
-                    <div className="flex items-center text-teal-600 font-medium text-sm">
-                      Learn More
-                      <svg className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </div>
-                  </div>
-                </Link>
-              </div>
+                </div>
+              </Link>
             </li>
           ))}
-        </div>
+        </ul>
 
         <div className="mt-16 text-center">
           <Link href="/services" className="btn-secondary">

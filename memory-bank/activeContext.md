@@ -74,3 +74,7 @@ Building the scroll-driven "Safe Harbor" story hero for the homepage: a family i
 - Open the PR (gh CLI not logged in; Adam to run `gh auth login` or use the compare link). Branch pushed through `ccb456f` (terms + accessibility pages).
 - Confirm a HIPAA Notice of Privacy Practices is given at intake (privacy page says so)
 - Turn `.cursorrules` / `.clinerules` / `.windsurfrules` / `.antigravity/rules.md` into pointers to CLAUDE.md?
+
+## Done 2026-12-16 (branch design/impeccable-pass, local, not pushed)
+Impeccable design pass: readable banner titles site-wide, sticky phone bar, simpler nav, brand-token cleanup, Body & Brain 3D tilt. Boat hero untouched. See tasks/todo.md Review for open questions.
+

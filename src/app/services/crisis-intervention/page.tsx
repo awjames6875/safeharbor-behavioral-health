@@ -26,9 +26,9 @@ export default function CrisisInterventionPage() {
         { position: 3, name: "Crisis Intervention", item: "https://www.safeharborbehavioralhealth.com/services/crisis-intervention" },
       ]} />
     <div className="min-h-screen">
-      <section className="bg-gradient-to-br from-navy-700 to-navy-900 text-white py-16">
+      <section className="bg-gradient-to-br from-navy-700 to-navy-900 text-white py-16 page-banner">
         <div className="container mx-auto px-4 text-center">
-          <h1 className="text-4xl font-bold mb-4">Crisis Intervention Resources</h1>
+          <h1 className="page-banner-title text-4xl font-bold mb-4">Crisis Intervention Resources</h1>
           <p className="text-xl opacity-95 max-w-2xl mx-auto">
             If you or someone you know is in immediate danger, please call 911
           </p>

@@ -66,7 +66,7 @@ export default function AdamJamesPage() {
             />
             <div className="min-h-screen bg-gray-50">
                 {/* Hero Section */}
-                <section className="bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 text-white pt-44 pb-20">
+                <section className="bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 text-white pt-44 pb-20 page-banner">
                     <div className="container mx-auto px-4">
                         <div className="flex flex-col lg:flex-row items-center gap-12 max-w-6xl mx-auto">
                             <div className="relative w-64 h-64 lg:w-80 lg:h-80 flex-shrink-0">
@@ -79,7 +79,7 @@ export default function AdamJamesPage() {
                                 />
                             </div>
                             <div className="text-center lg:text-left">
-                                <h1 className="text-4xl lg:text-5xl font-bold mb-4">{adamJamesBio.name}</h1>
+                                <h1 className="page-banner-title text-4xl lg:text-5xl font-bold mb-4">{adamJamesBio.name}</h1>
                                 <p className="text-xl lg:text-2xl opacity-95 mb-6">{adamJamesBio.tagline}</p>
                                 <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
                                     {adamJamesBio.companies.map((company, index) => (
@@ -168,7 +168,7 @@ export default function AdamJamesPage() {
                             </div>
 
                             {/* The Fall */}
-                            <div className="bg-white rounded-2xl p-8 shadow-sm border-l-4 border-amber-500">
+                            <div className="bg-white rounded-2xl p-8 shadow-sm border border-navy-900/10">
                                 <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-3">
                                     <span className="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center text-amber-600">
                                         ⚖️
@@ -214,7 +214,7 @@ export default function AdamJamesPage() {
                             {/* Current Ventures */}
                             <div className="bg-white rounded-2xl p-8 shadow-sm">
                                 <h2 className="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-3">
-                                    <span className="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center text-purple-600">
+                                    <span className="w-10 h-10 bg-teal-100 rounded-full flex items-center justify-center text-teal-700">
                                         🎯
                                     </span>
                                     Current Ventures

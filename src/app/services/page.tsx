@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import PageBanner from '@/components/sections/PageBanner'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
@@ -181,26 +182,22 @@ export default function ServicesPage() {
       />
 
       <div className="min-h-screen">
-        <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white pt-44 pb-16">
-          <div className="container mx-auto px-4">
-            <h1 className="text-4xl font-bold mb-4">Our Services</h1>
-            <p className="text-xl opacity-95 max-w-2xl">
-              Comprehensive mental health services tailored to children, teens, adults, and families.
-            </p>
-          </div>
-        </section>
+        <PageBanner
+          title="Our Services"
+          subtitle="Comprehensive mental health services tailored to children, teens, adults, and families."
+        />
 
-        <section className="py-16 bg-gray-50">
+        <section className="py-24 bg-cream-50">
           <div className="container mx-auto px-4">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {services.map((service) => (
-                <div key={service.href} className="bg-white rounded-lg shadow-md p-8 hover:shadow-xl transition-shadow">
+                <div key={service.href} className="soft-card">
                   <div className="text-5xl mb-4">{service.icon}</div>
                   <h2 className="text-2xl font-bold text-gray-900 mb-3">{service.title}</h2>
                   <p className="text-gray-600 mb-4">{service.description}</p>
                   <Link
                     href={service.href}
-                    className="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700"
+                    className="inline-flex min-h-[44px] items-center text-teal-600 font-semibold hover:text-primary-700"
                   >
                     Learn More
                     <svg
@@ -221,7 +218,7 @@ export default function ServicesPage() {
           </div>
         </section>
 
-        <section className="py-16 bg-white">
+        <section className="py-24 bg-white">
           <div className="container mx-auto px-4">
             <div className="bg-primary-50 rounded-lg p-8 lg:p-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">We Treat a Wide Range of Conditions</h2>

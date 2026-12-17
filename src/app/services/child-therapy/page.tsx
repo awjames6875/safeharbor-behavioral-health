@@ -66,10 +66,10 @@ export default function ChildTherapyPage() {
         </div>
       </div>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Individual Child Therapy</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">Individual Child Therapy</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Specialized therapy services for children ages 5-12 in a safe, nurturing environment
             </p>
@@ -233,15 +233,15 @@ export default function ChildTherapyPage() {
               <div>
                 <h2 className="text-2xl font-bold text-navy-800 mb-6">Session Duration & Frequency</h2>
                 <div className="space-y-4">
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Session Length</h3>
                     <p className="text-gray-700">45-50 minutes per session, designed for children's attention spans</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Frequency</h3>
                     <p className="text-gray-700">Weekly sessions initially, with flexibility based on progress and needs</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Treatment Duration</h3>
                     <p className="text-gray-700">Typically 3-6 months, depending on individual goals and progress</p>
                   </div>

@@ -48,3 +48,6 @@
 
 ## Launch Readiness
 Not re-scored since 2025-12-10 (was 78%). Re-score after the hero ships.
+
+## 2026-12-16: Impeccable design pass done on design/impeccable-pass (not pushed). Open: ages stat, 24/7 trust-bar claim, voice-agent bubble on phones, outdated e2e tests.
+

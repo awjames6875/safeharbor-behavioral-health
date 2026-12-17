@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const categories = [
   { name: 'All Posts', slug: 'all', color: 'bg-teal-100 text-teal-800' },
   { name: 'Child', slug: 'child', color: 'bg-blue-100 text-blue-800' },
-  { name: 'Teen', slug: 'teen', color: 'bg-purple-100 text-purple-800' },
+  { name: 'Teen', slug: 'teen', color: 'bg-teal-100 text-teal-800' },
   { name: 'Parents', slug: 'parents', color: 'bg-green-100 text-green-800' },
   { name: 'Body & Brain', slug: 'body-brain', color: 'bg-orange-100 text-orange-800' },
 ]

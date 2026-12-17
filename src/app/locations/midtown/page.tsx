@@ -174,9 +174,9 @@ export default function MidtownPage() {
         }}
       />
       <div className="min-h-screen">
-        <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-16">
+        <section className="bg-gradient-to-br from-primary-600 to-primary-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-bold mb-4">Midtown Tulsa Location</h1>
+          <h1 className="page-banner-title text-4xl font-bold mb-4">Midtown Tulsa Location</h1>
           <p className="text-xl opacity-95">2510 East 15th Street, Tulsa, OK 74104</p>
         </div>
       </section>

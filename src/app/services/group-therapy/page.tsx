@@ -21,10 +21,10 @@ export default function GroupTherapyPage() {
       ]} />
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-500 to-navy-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-navy-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">Group Therapy</h1>
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-6">Group Therapy</h1>
             <p className="text-xl md:text-2xl opacity-95 mb-8">
               Find support, connection, and healing in our professionally-led therapy groups
             </p>
@@ -201,19 +201,19 @@ export default function GroupTherapyPage() {
               <div>
                 <h2 className="text-2xl font-bold text-navy-800 mb-6">Session Duration & Frequency</h2>
                 <div className="space-y-4">
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Session Length</h3>
                     <p className="text-gray-700">90 minutes per group session</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Frequency</h3>
                     <p className="text-gray-700">Weekly sessions, same day and time each week</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Group Duration</h3>
                     <p className="text-gray-700">Most groups run 10-16 weeks, some are ongoing</p>
                   </div>
-                  <div className="border-l-4 border-teal-500 pl-4">
+                  <div className="border border-navy-900/10 pl-4">
                     <h3 className="font-semibold text-navy-800">Group Size</h3>
                     <p className="text-gray-700">6-10 members for optimal participation</p>
                   </div>

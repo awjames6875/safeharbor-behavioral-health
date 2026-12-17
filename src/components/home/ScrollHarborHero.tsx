@@ -118,7 +118,7 @@ export default function ScrollHarborHero() {
           v.setAttribute('muted', '')
           v.setAttribute('playsinline', '')
           v.setAttribute('aria-hidden', 'true')
-          v.className = 'absolute inset-0 h-full w-full object-contain'
+          v.className = 'absolute inset-0 h-full w-full object-cover'
           v.style.opacity = '0'
           v.style.zIndex = String(10 + i)
           v.src = URL.createObjectURL(blob)
@@ -284,7 +284,7 @@ export default function ScrollHarborHero() {
               {...(k === 0 ? { fetchPriority: 'high' as const } : { loading: 'lazy' as const })}
               decoding="async"
               style={{ opacity: k === 0 ? 1 : 0 }}
-              className="absolute inset-0 h-full w-full object-cover md:object-contain"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           ))}
         </div>

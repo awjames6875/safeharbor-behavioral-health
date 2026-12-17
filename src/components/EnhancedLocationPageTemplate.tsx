@@ -80,7 +80,7 @@ export default function EnhancedLocationPageTemplate({ location }: EnhancedLocat
 
       <div className="min-h-screen">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-teal-600 to-teal-800 text-white py-16">
+        <section className="bg-gradient-to-br from-teal-600 to-teal-800 text-white py-16 page-banner">
           <div className="container mx-auto px-4">
             <nav className="mb-6 text-sm">
               <ol className="flex items-center space-x-2">
@@ -92,7 +92,7 @@ export default function EnhancedLocationPageTemplate({ location }: EnhancedLocat
               </ol>
             </nav>
             
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
+            <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-4">
               Child Therapy {location.city} | Medicaid Accepted | Safe Harbor Behavioral Health
             </h1>
             <p className="text-xl opacity-95 max-w-3xl mb-6">
@@ -231,7 +231,7 @@ export default function EnhancedLocationPageTemplate({ location }: EnhancedLocat
                     <p className="text-gray-700 text-sm mb-3">
                       Immediate support for mental health crises, suicidal thoughts, and emergency situations.
                     </p>
-                    <p className="text-xs text-teal-600 font-medium">✓ 24/7 Support Available</p>
+                    <p className="text-xs text-teal-600 font-medium">✓ 988 is free and open 24/7</p>
                   </div>
 
                   <div className="bg-teal-50 rounded-lg p-6">

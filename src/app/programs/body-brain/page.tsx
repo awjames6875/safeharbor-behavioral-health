@@ -6,11 +6,11 @@ export default function BodyBrainPage() {
   return (
     <div className="min-h-screen">
       {/* HERO SECTION */}
-      <section className="relative bg-gradient-to-br from-teal-600 via-teal-500 to-navy-700 text-white pt-56 pb-20 overflow-hidden md:pt-60">
+      <section className="page-banner relative bg-gradient-to-br from-teal-600 via-teal-500 to-navy-700 text-white pt-56 pb-20 overflow-hidden md:pt-60">
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="page-banner-title text-4xl md:text-6xl font-bold mb-6 leading-tight">
               Where Movement Meets
               <span className="block text-cream-100">Mental Health</span>
             </h1>
@@ -429,9 +429,10 @@ export default function BodyBrainPage() {
             </div>
 
             <div className="space-y-6">
-              <div className="bg-teal-50 rounded-2xl p-6 border-l-4 border-teal-500">
+              <div className="bg-teal-50 rounded-2xl p-6 border border-navy-900/10">
                 <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
                   <div className="flex-1">
+                    <span aria-hidden="true" className="mb-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600/10 text-teal-600"><svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3M4 11h16M5 5h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" /></svg></span>
                     <h3 className="text-2xl font-bold text-navy-800 mb-2">Monday: Mindful Movement</h3>
                     <p className="text-navy-600 leading-relaxed">
                       Start the week with intention through yoga, tai chi, and meditation practices that center 
@@ -444,9 +445,10 @@ export default function BodyBrainPage() {
                 </div>
               </div>
 
-              <div className="bg-cream-50 rounded-2xl p-6 border-l-4 border-cream-400">
+              <div className="bg-cream-50 rounded-2xl p-6 border border-navy-900/10">
                 <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
                   <div className="flex-1">
+                    <span aria-hidden="true" className="mb-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600/10 text-teal-600"><svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3M4 11h16M5 5h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" /></svg></span>
                     <h3 className="text-2xl font-bold text-navy-800 mb-2">Tuesday: Team Building Sports</h3>
                     <p className="text-navy-600 leading-relaxed">
                       Build social skills and cooperation through modified team games designed for success, 
@@ -459,9 +461,10 @@ export default function BodyBrainPage() {
                 </div>
               </div>
 
-              <div className="bg-navy-50 rounded-2xl p-6 border-l-4 border-navy-500">
+              <div className="bg-navy-50 rounded-2xl p-6 border border-navy-900/10">
                 <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
                   <div className="flex-1">
+                    <span aria-hidden="true" className="mb-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600/10 text-teal-600"><svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3M4 11h16M5 5h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" /></svg></span>
                     <h3 className="text-2xl font-bold text-navy-800 mb-2">Wednesday: Yoga & Breathwork</h3>
                     <p className="text-navy-600 leading-relaxed">
                       Mid-week reset with deep breathing techniques, gentle stretching, and stress-relief 
@@ -474,9 +477,10 @@ export default function BodyBrainPage() {
                 </div>
               </div>
 
-              <div className="bg-teal-50 rounded-2xl p-6 border-l-4 border-teal-600">
+              <div className="bg-teal-50 rounded-2xl p-6 border border-navy-900/10">
                 <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
                   <div className="flex-1">
+                    <span aria-hidden="true" className="mb-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600/10 text-teal-600"><svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3M4 11h16M5 5h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" /></svg></span>
                     <h3 className="text-2xl font-bold text-navy-800 mb-2">Thursday: Adventure Activities</h3>
                     <p className="text-navy-600 leading-relaxed">
                       Challenge comfort zones safely through obstacle courses, adventure games, and outdoor 
@@ -489,9 +493,10 @@ export default function BodyBrainPage() {
                 </div>
               </div>
 
-              <div className="bg-cream-50 rounded-2xl p-6 border-l-4 border-cream-500">
+              <div className="bg-cream-50 rounded-2xl p-6 border border-navy-900/10">
                 <div className="flex flex-col md:flex-row items-start md:items-center justify-between">
                   <div className="flex-1">
+                    <span aria-hidden="true" className="mb-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600/10 text-teal-600"><svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3M4 11h16M5 5h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z" /></svg></span>
                     <h3 className="text-2xl font-bold text-navy-800 mb-2">Friday: Creative Movement</h3>
                     <p className="text-navy-600 leading-relaxed">
                       End the week with creative expression through dance, movement improvisation, and 

@@ -59,53 +59,47 @@ export default function ContactSection() {
   }
 
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="py-24 bg-cream-50">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-navy-800 mb-4">
+            <h2 className="font-serif text-3xl md:text-4xl text-navy-900 mb-4">
               Get Help Today
             </h2>
             <p className="text-lg text-gray-600">
-              We're here to help your family heal and thrive
+              We&apos;re here to help your family heal and thrive
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Information */}
             <div>
-              {/* Crisis Hotline - Most Prominent */}
-              <div className="bg-red-50 border-2 border-red-300 rounded-lg p-6 mb-6">
-                <h3 className="text-xl font-bold text-red-700 mb-2">
-                  🆘 Crisis Support Available 24/7
+              {/* Crisis line: calm secondary card */}
+              <div className="soft-card mb-6 !p-6">
+                <h3 className="font-serif text-xl text-navy-900 mb-2">
+                  In a Crisis? Call or Text 988
                 </h3>
-                <p className="text-gray-700 mb-3">
-                  If your child is in immediate danger, don't wait.
+                <p className="text-slate-600 mb-4">
+                  If your child is in immediate danger, don&apos;t wait.
                 </p>
-                <div className="space-y-2">
-                  <a
-                    href="tel:988"
-                    className="block bg-red-600 text-white text-center px-6 py-3 rounded-md hover:bg-red-700 transition-colors font-bold text-lg"
-                  >
-                    Call or Text 988 - Crisis Lifeline
+                <div className="flex flex-col gap-3 sm:flex-row">
+                  <a href="tel:988" className="btn-secondary">
+                    Call or Text 988
                   </a>
-                  <a
-                    href="tel:911"
-                    className="block bg-white text-red-600 border-2 border-red-600 text-center px-6 py-3 rounded-md hover:bg-red-50 transition-colors font-bold"
-                  >
-                    Call 911 - Emergency
+                  <a href="tel:911" className="btn-secondary">
+                    Call 911
                   </a>
                 </div>
               </div>
 
               {/* Regular Contact Info */}
-              <div className="bg-white rounded-lg shadow-lg p-6 mb-6">
-                <h3 className="text-2xl font-bold text-navy-800 mb-4">
-                  📞 Call Us Today
+              <div className="soft-card !p-6 mb-6">
+                <h3 className="font-serif text-2xl text-navy-900 mb-4">
+                  Call Us Today
                 </h3>
                 <a
                   href="tel:918-553-5746"
-                  className="text-3xl font-bold text-teal-600 hover:text-teal-700 transition-colors"
+                  className="btn-primary !text-2xl !px-8"
                 >
                   (918) 553-5746
                 </a>
@@ -138,7 +132,7 @@ export default function ContactSection() {
               </div>
 
               {/* Map Placeholder */}
-              <div className="bg-gray-200 rounded-lg h-64 flex items-center justify-center">
+              <div className="bg-slate-100 rounded-2xl h-64 flex items-center justify-center">
                 <div className="text-center">
                   <svg className="w-12 h-12 mx-auto mb-2 text-gray-400" fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24" stroke="currentColor">
                     <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -151,8 +145,8 @@ export default function ContactSection() {
 
             {/* Contact Form */}
             <div>
-              <div className="bg-white rounded-lg shadow-lg p-6">
-                <h3 className="text-2xl font-bold text-navy-800 mb-6">
+              <div className="soft-card !p-6">
+                <h3 className="font-serif text-2xl text-navy-900 mb-6">
                   Request an Appointment
                 </h3>
                 
@@ -275,7 +269,7 @@ export default function ContactSection() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-teal-500 text-white px-6 py-3 rounded-md hover:bg-teal-600 transition-colors font-semibold text-lg disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="w-full btn-primary w-full disabled:opacity-50 disabled:cursor-not-allowed"
                   >
                     {isSubmitting ? 'Submitting...' : 'Request Appointment'}
                   </button>

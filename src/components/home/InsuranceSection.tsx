@@ -9,17 +9,17 @@ export default function InsuranceSection() {
   ]
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-24 bg-white">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-navy-800 mb-4">
+          <h2 className="font-serif text-3xl md:text-4xl text-navy-900 mb-4">
             Insurance &amp; Coverage
           </h2>
-          <p className="text-lg text-gray-600 mb-8">
+          <p className="text-lg text-slate-600 mb-10">
             Quality emotional wellness support should be accessible to every family.
           </p>
 
-          <div className="bg-cream-100 rounded-lg p-8 mb-6">
+          <div className="bg-cream-50 rounded-2xl border border-navy-900/10 p-8 mb-6">
             {/* Currently Accepting */}
             <h3 className="text-lg font-bold text-navy-800 mb-4 uppercase tracking-wide">
               Currently Accepting
@@ -28,9 +28,9 @@ export default function InsuranceSection() {
               {accepting.map((insurance, index) => (
                 <div
                   key={index}
-                  className="bg-green-50 border-2 border-green-300 rounded-lg py-4 px-8 text-base font-bold text-green-800 shadow-sm flex items-center gap-2"
+                  className="bg-white border border-teal-600/30 rounded-full py-3 px-6 text-base font-semibold text-navy-900 flex items-center gap-2"
                 >
-                  <span className="text-xl">✅</span>
+                  <span className="text-teal-600">✓</span>
                   {insurance.name}
                 </div>
               ))}
@@ -47,8 +47,8 @@ export default function InsuranceSection() {
             </a>
           </p>
 
-          <div className="bg-teal-50 border-2 border-teal-200 rounded-lg p-6">
-            <h3 className="text-xl font-bold text-navy-800 mb-3">
+          <div className="soft-card">
+            <h3 className="font-serif text-xl text-navy-900 mb-3">
               No Insurance? We Can Help
             </h3>
             <p className="text-gray-600 mb-4">
@@ -57,13 +57,13 @@ export default function InsuranceSection() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="inline-block bg-teal-500 text-white px-6 py-3 rounded-md hover:bg-teal-600 transition-colors font-semibold"
+                className="btn-primary"
               >
                 Learn About Financial Assistance
               </Link>
               <a
                 href="tel:918-553-5746"
-                className="inline-block bg-white text-teal-600 border-2 border-teal-500 px-6 py-3 rounded-md hover:bg-teal-50 transition-colors font-semibold"
+                className="btn-secondary"
               >
                 Call for Insurance Verification
               </a>

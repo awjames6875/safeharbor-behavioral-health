@@ -6,6 +6,7 @@ import SkipNavigation from '@/components/SkipNavigation'
 import StickyHeader from '@/components/layout/StickyHeader'
 import SEOTracking from '@/components/SEOTracking'
 import FloatingActions from '@/components/FloatingActions'
+import MobileActionBar from '@/components/layout/MobileActionBar'
 import VoiceAgent from '@/components/VoiceAgent'
 import { OrganizationSchema, WebsiteSchema } from '@/components/SchemaMarkup'
 
@@ -144,7 +145,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased">
         <SkipNavigation />
-        <div className="min-h-screen flex flex-col">
+        <div className="min-h-screen flex flex-col pb-16 lg:pb-0">
           <Header />
           <main id="main-content" className="flex-grow">
             {children}
@@ -152,6 +153,7 @@ export default function RootLayout({
           <Footer />
         </div>
         <FloatingActions />
+        <MobileActionBar />
         <VoiceAgent />
       </body>
     </html>

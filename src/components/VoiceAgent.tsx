@@ -176,7 +176,7 @@ export default function VoiceAgent() {
         const lower = input.toLowerCase();
 
         if (lower.includes('crisis') || lower.includes('suicide') || lower.includes('hurt myself') || lower.includes('end my life')) {
-            return "I'm here for you. If you're in crisis, please call 988 (Suicide & Crisis Lifeline) immediately - they're available 24/7. You can also call Safe Harbor's crisis line at (918) 553-5746. You're not alone, and help is available right now.";
+            return "I'm here for you. If you're in crisis, please call 988 (Suicide & Crisis Lifeline) immediately - they're available 24/7. You're not alone, and help is available right now.";
         }
 
         if (lower.includes('book') || lower.includes('appointment') || lower.includes('schedule')) {
@@ -196,7 +196,7 @@ export default function VoiceAgent() {
         }
 
         if (lower.includes('hour') || lower.includes('open') || lower.includes('when')) {
-            return "We're open Monday-Friday 8:00 AM - 6:00 PM and Saturday 9:00 AM - 2:00 PM. For crisis support, we're available 24/7 at (918) 553-5746.";
+            return "We're open Monday-Friday 8:00 AM - 6:00 PM and Saturday 9:00 AM - 2:00 PM. In a crisis, call or text 988 any time, day or night.";
         }
 
         if (lower.includes('location') || lower.includes('where') || lower.includes('address')) {
@@ -302,9 +302,9 @@ export default function VoiceAgent() {
                                 <div className="flex justify-start">
                                     <div className="bg-white rounded-2xl rounded-bl-md px-4 py-3 shadow-sm border border-gray-100">
                                         <div className="flex gap-1.5">
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '0ms' }} />
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '150ms' }} />
-                                            <span className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{ animationDelay: '300ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '0ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '150ms' }} />
+                                            <span className="w-2 h-2 bg-teal-400 rounded-full" style={{ animationDelay: '300ms' }} />
                                         </div>
                                     </div>
                                 </div>
@@ -382,7 +382,7 @@ export default function VoiceAgent() {
                                         key={action}
                                         onClick={() => sendMessage(action)}
                                         disabled={isLoading}
-                                        className="px-3 py-1.5 bg-gray-100 hover:bg-teal-50 hover:text-teal-700 text-gray-600 text-xs rounded-full whitespace-nowrap transition-colors disabled:opacity-50"
+                                        className="px-3 py-1.5 bg-gray-100 hover:bg-teal-50 hover:text-teal-700 text-navy-900 text-xs rounded-full whitespace-nowrap transition-colors disabled:opacity-50"
                                     >
                                         {action}
                                     </button>

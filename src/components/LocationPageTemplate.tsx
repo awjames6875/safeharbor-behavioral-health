@@ -45,9 +45,9 @@ export default function LocationPageTemplate({ data }: { data: LocationData }) {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-teal-600 to-teal-800 text-white py-16">
+      <section className="bg-gradient-to-br from-teal-600 to-teal-800 text-white py-16 page-banner">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
+          <h1 className="page-banner-title text-4xl md:text-5xl font-bold mb-4">
             Child & Teen Therapy in {data.name} | Safe Harbor Behavioral Health
           </h1>
           <p className="text-xl opacity-95 max-w-3xl">
