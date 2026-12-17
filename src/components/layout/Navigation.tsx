@@ -85,7 +85,7 @@ export default function Navigation({ mobile = false, onItemClick }: NavProps) {
   const linkClass = (href: string) => {
     const baseClass = mobile
       ? 'block py-2 px-4 text-navy-700 hover:bg-teal-50 rounded-md'
-      : 'text-navy-700 hover:text-teal-600 px-2 rounded-md text-[13px] font-semibold transition-colors whitespace-nowrap flex items-center h-10'
+      : 'text-navy-700 hover:text-teal-600 px-2 rounded-md text-[0.8125rem] font-semibold transition-colors whitespace-nowrap flex items-center h-10'
 
     const activeClass = pathname === href ? (mobile ? 'bg-teal-50 text-teal-600' : 'text-teal-600') : ''
 

@@ -79,6 +79,16 @@
 html {
   scroll-behavior: smooth;
 }
+/* Big screens: scale all rem sizes up so text is not tiny */
+@media (min-width: 1920px) {
+  html { font-size: 125%; }
+}
+@media (min-width: 2560px) {
+  html { font-size: 150%; }
+}
+@media (min-width: 3200px) {
+  html { font-size: 187.5%; }
+}
 /* Calm 3D tilt: subtle, slow, off for reduced motion */
 .tilt-3d-stage {
   perspective: 1200px;
