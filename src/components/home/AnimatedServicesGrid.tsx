@@ -1,6 +1,7 @@
 'use client'
 
 import React from 'react'
+import { GlowingEffect } from '@/components/ui/glowing-effect'
 import Link from 'next/link'
 
 const services = [
@@ -58,8 +59,10 @@ export default function AnimatedServicesGrid() {
         <ul className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => (
             <li key={service.title} className="list-none">
-              <Link href={service.link} className="soft-card group flex h-full flex-col gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600/10 text-3xl">
+              <div className="relative h-full rounded-[1.25rem] border-[0.75px] border-slate-200 p-2">
+                <GlowingEffect spread={40} glow={true} disabled={false} proximity={64} inactiveZone={0.01} borderWidth={3} />
+              <Link href={service.link} className="soft-card group relative flex h-full flex-col gap-4">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600/10 text-3xl transition-transform duration-[600ms] group-hover:scale-110">
                   {service.icon}
                 </div>
                 <div>
@@ -69,12 +72,13 @@ export default function AnimatedServicesGrid() {
                   <p className="mb-4 leading-relaxed text-slate-600">{service.description}</p>
                   <div className="flex items-center text-sm font-medium text-teal-600">
                     Learn More
-                    <svg className="ml-1 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg className="ml-1 h-4 w-4 transition-transform duration-[600ms] group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
                   </div>
                 </div>
               </Link>
+              </div>
             </li>
           ))}
         </ul>

@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { GlowingEffect } from '@/components/ui/glowing-effect'
 import ScrollHarborHero from '@/components/home/ScrollHarborHero'
 import TrustBar from '@/components/home/TrustBar'
 import AnimatedServicesGrid from '@/components/home/AnimatedServicesGrid'
@@ -165,11 +166,14 @@ export default function HomePage() {
               { href: '/services/adult-mental-health', icon: '🙋', title: 'I Need Help', text: 'Adult emotional wellness support and drug and alcohol counseling. Medicaid, BCBS, and Aetna accepted. Zoom sessions statewide. Same-week appointments.' },
               { href: '/partners', icon: '🏢', title: "I'm an Organization", text: 'Partner with us to bring behavioral health directly to your facility. We fund your program.' },
             ].map((path) => (
-              <a key={path.href} href={path.href} className="soft-card group block text-left">
+              <div key={path.href} className="relative rounded-[1.25rem] border-[0.75px] border-slate-200 p-2">
+                <GlowingEffect spread={40} glow={true} disabled={false} proximity={64} inactiveZone={0.01} borderWidth={3} />
+              <a href={path.href} className="soft-card group relative block h-full text-left">
                 <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-teal-600/10 text-2xl">{path.icon}</div>
                 <h3 className="mb-2 font-serif text-xl text-navy-900 transition-colors duration-[600ms] group-hover:text-teal-600">{path.title}</h3>
                 <p className="leading-relaxed text-slate-600">{path.text}</p>
               </a>
+              </div>
             ))}
           </div>
         </div>

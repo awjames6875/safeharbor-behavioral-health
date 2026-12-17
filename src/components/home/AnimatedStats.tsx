@@ -48,7 +48,7 @@ export default function AnimatedStats() {
 
         <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
           {stats.map((stat) => (
-            <div key={stat.label} className="rounded-2xl border border-white/15 bg-white/5 p-6 text-center">
+            <div key={stat.label} className="rounded-2xl border border-white/15 bg-white/5 p-6 text-center transition-transform duration-[600ms] hover:scale-105">
               <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-teal-600/20">
                 <span className="text-2xl">{stat.icon}</span>
               </div>
